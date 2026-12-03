@@ -124,6 +124,8 @@ kyc:
 
 ## Usage
 
+Service map and how the components connect: [docs/architecture.md](docs/architecture.md).
+
 ### Initial configuration
 
 All the OpenDAX deployment files have their confguration stored in `config/app.yml`.
