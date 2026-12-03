@@ -97,7 +97,7 @@ parity:
   rpcport: 8545
   port: 30303
 bitcoind:
-  enabled: false
+  enabled: true
   rpcuser: admin
   rpcpassword: changeme
   address: bitcoind
