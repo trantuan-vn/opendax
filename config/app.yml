@@ -28,13 +28,13 @@ kyc:
   sandbox_mode: true
   api_endpoint: https://api.kycaid.com/
 vault:
-  root_token: s.wQIDB5VSf0cckjlOMTzjIQeU
-  peatio_rails_token: s.6ApEtM25Jk2mblPtJ5rFijlm
-  peatio_crypto_token: s.h4i7NFEDrptXeEVsZMvVqus3
-  peatio_upstream_token: s.H5qXQDGCUlF8MSsEjFsSFfm8
-  peatio_matching_token: s.HMwHvCQ0GGIXr7RdKBLZx3sQ
-  barong_token: s.P7GLLaWXDZ3iWa7FiVlE0lg8
-  finex_engine_token: s.Vt9zzehBpvUIcO5OpmhUFKvi
+  root_token: s.SStpRFGKLQh7SiAJy5ucZisR
+  peatio_rails_token: s.7JhengVnKGU9Wbuf3GwraXdj
+  peatio_crypto_token: s.SIwUxaOjg9WMLbyYAecznGsm
+  peatio_upstream_token: s.7AoN19lnqM4DROim8Dqkp5Tl
+  peatio_matching_token: s.XbuxXcmY1GJQuntSu96vVQZC
+  barong_token: s.eE1kbtVhzWP1Aup6kQo4QpVf
+  finex_engine_token: s.2Z4Ht8H33IPPMpjzQ8eoz3Hd
 database:
   host: db
   adapter: mysql

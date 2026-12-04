@@ -8,7 +8,8 @@ services:
       - ../config/gateway:/etc/envoy/
     command: /usr/local/bin/envoy -l info -c /etc/envoy/envoy.yaml
     labels:
-      - "traefik.http.routers.gateway-opendax.rule=Host(`www.app.local`) && PathPrefix(`/api`,`/admin`,`/assets/`)"
+      - "traefik.http.routers.gateway-opendax.rule=Host(`www.app.local`) && (PathPrefix(`/api`) || PathPrefix(`/admin`) || PathPrefix(`/assets/`))"
+      - "traefik.http.routers.gateway-opendax.priority=100"
       - "traefik.enable=true"
       - "traefik.http.services.gateway-opendax.loadbalancer.server.port=8099"
       - "traefik.http.routers.gateway-opendax.entrypoints=web"

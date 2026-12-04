@@ -3,7 +3,7 @@ version: '3.6'
 services:
   proxy:
     restart: always
-    image: traefik:2.1.8
+    image: traefik:v3.6
     ports:
       - "80:80"
       - "443:443"
